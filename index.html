@@ -359,6 +359,41 @@
   }
   .quote em{display:block;font-style:normal;font-family:var(--cond);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#9CB2D2;margin-bottom:3px}
 
+  /* ---------- 소개 영상 ---------- */
+  .promo{background:var(--cream-2);border-bottom:1px solid var(--line-soft)}
+  .promo-grid{display:grid;gap:28px;margin-top:32px}
+  @media(min-width:820px){ .promo-grid{grid-template-columns:340px 1fr;gap:44px;align-items:center} }
+  .phone.promo-phone{width:min(88vw,340px)}
+  .promo video{cursor:pointer}
+  .promo-badge{
+    position:absolute;left:10px;bottom:12px;display:inline-flex;align-items:center;gap:6px;
+    font-family:inherit;font-size:11.5px;font-weight:800;line-height:1;color:#F3F1EC;cursor:pointer;
+    background:rgba(10,16,26,.62);border:1px solid rgba(243,241,236,.3);border-radius:999px;padding:7px 11px;
+    transition:opacity .22s,transform .22s;
+  }
+  .promo-badge.is-off{opacity:0;transform:translateY(4px);pointer-events:none}
+  .promo-body{display:grid;gap:16px;align-content:start;max-width:520px}
+  .promo-card{background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r);padding:22px;box-shadow:var(--shadow-soft)}
+  .promo-card h3{margin:0;font-size:16px;font-weight:800;letter-spacing:-.02em}
+  .promo-list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:11px}
+  .promo-list li{display:flex;gap:10px;font-size:13.6px;line-height:1.66;color:var(--ink-2)}
+  .promo-list li span{
+    flex:0 0 auto;width:20px;height:20px;border-radius:50%;background:var(--blue-soft);color:var(--blue-deep);
+    font-family:var(--cond);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px;
+  }
+  .promo-cta{
+    display:flex;align-items:center;justify-content:center;gap:8px;width:100%;
+    font-family:inherit;font-size:15px;font-weight:800;letter-spacing:-.01em;color:#fff;cursor:pointer;
+    background:var(--blue);border:1px solid var(--blue);border-radius:13px;padding:15px 18px;
+    box-shadow:0 14px 30px -18px rgba(47,107,216,.8);
+  }
+  .promo-cta:hover{background:var(--blue-deep);border-color:var(--blue-deep)}
+  .promo-cta .lbl-off{display:none}
+  .promo-cta[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+  .promo-cta[aria-pressed="true"] .lbl-on{display:none}
+  .promo-cta[aria-pressed="true"] .lbl-off{display:inline}
+  .promo-tip{margin:0;text-align:center}
+
   /* ---------- 샘플 ---------- */
   .sample{
     background:var(--white);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
@@ -609,6 +644,50 @@
 </header>
 
 <main>
+
+<!-- ================= 소개 영상 (24초) ================= -->
+<section class="sec promo" id="intro">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">Intro — 24초</span>
+      <h2 class="sec-title">예다움 24초 소개 영상</h2>
+      <p class="sec-lead">글로 다 읽으시기 전에 24초로 먼저 보세요. 소리 없이 흘러가고, 필요하실 때 소리를 켜시면 됩니다.</p>
+    </div>
+
+    <div class="promo-grid">
+      <div data-rv>
+        <figure class="phone promo-phone">
+          <div class="phone-screen">
+            <video id="promoVideo" src="promo-video.mp4" poster="promo-poster.png" width="1080" height="1920"
+                   autoplay muted loop playsinline preload="metadata"
+                   aria-label="예다움 홍보대행 소개 영상 24초"></video>
+            <button type="button" class="promo-badge" id="promoBadge" aria-label="영상 소리 켜기">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9.5h3.4L12 5.6v12.8L7.4 14.5H4V9.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m16 9.5 4.5 5m0-5-4.5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              소리 켜기
+            </button>
+          </div>
+        </figure>
+        <p class="phone-note">24초 · 세로 영상 · 소리 포함<br>영상이나 아래 버튼을 누르면 소리가 켜집니다</p>
+      </div>
+
+      <div class="promo-body" data-rv>
+        <div class="promo-card">
+          <h3>이 24초에 담은 것</h3>
+          <ul class="promo-list">
+            <li><span>1</span>“가게는 좋은데 손님이 안 늘죠?” — 정관 사장님이 실제로 겪는 문제부터 꺼냅니다.</li>
+            <li><span>2</span>해 드리는 일 다섯 가지 — 블로그 · 클립 쇼츠 · 플레이스 · 당근 · 한 장 홈페이지를 한 장면씩.</li>
+            <li><span>3</span>12월에 닫히는 지원금, 그리고 상담 전화 한 줄로 끝냅니다.</li>
+          </ul>
+        </div>
+        <button type="button" class="promo-cta" id="promoSoundBtn" aria-pressed="false">
+          <span class="lbl-on">🔊 소리 켜고 크게 보기</span>
+          <span class="lbl-off">🔇 소리 끄기</span>
+        </button>
+        <p class="tiny promo-tip">소리를 켜면 영상 아래에 재생 바가 나타납니다. 재생 바 오른쪽 아래의 전체 화면 버튼을 누르면 크게 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ================= 01 왜 예다움 ================= -->
 <section class="sec" id="why">
@@ -1169,6 +1248,28 @@
       });
     }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
     items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* 소개 영상 — 누르면 소리 켜기 */
+  var pv = document.getElementById("promoVideo");
+  var pbtn = document.getElementById("promoSoundBtn");
+  var pbadge = document.getElementById("promoBadge");
+  if (pv && pbtn){
+    var setSound = function(on){
+      pv.muted = !on;
+      if (on){
+        pv.controls = true;
+        var pr = pv.play();
+        if (pr && pr.catch) pr.catch(function(){});
+      }
+      pbtn.setAttribute("aria-pressed", on ? "true" : "false");
+      if (pbadge) pbadge.classList.toggle("is-off", on);
+    };
+    pbtn.addEventListener("click", function(){ setSound(pv.muted); });
+    pv.addEventListener("click", function(){ if (pv.muted) setSound(true); });
+    if (pbadge){
+      pbadge.addEventListener("click", function(e){ e.stopPropagation(); setSound(true); });
+    }
   }
 
   /* 이 페이지 = 한 장 홈페이지 견본 → 05번 탭으로 */
