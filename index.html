@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>예다움 · 정관 동네 가게 홍보대행</title>
+<meta name="description" content="정관 동네 가게 전용 홍보대행. 네이버 블로그·클립 쇼츠·네이버 플레이스·당근 비즈프로필까지 한 번에. 부산 기장군 정관읍 방문 상담 무료. 010-5498-2889">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="예다움">
+<meta property="og:title" content="예다움 · 정관 동네 가게 홍보대행">
+<meta property="og:description" content="사장님은 가게 일만 하세요. 블로그·클립 쇼츠·네이버 플레이스까지 예다움이 직접 챙깁니다. 정관 현장 직접 방문, 불법 트래픽 작업 0%, 가게 맞춤 1편부터.">
+<meta property="og:url" content="https://yedaum.github.io/">
+<meta property="og:image" content="https://yedaum.github.io/char-hero.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="예다움 · 정관 동네 가게 홍보대행">
+<meta name="twitter:description" content="정관 동네 가게 전용 홍보대행. 블로그·클립 쇼츠·플레이스·당근까지 한 번에. 방문 상담 무료.">
+<meta name="twitter:image" content="https://yedaum.github.io/char-hero.png">
+<style>
+  /* ---------- 기본 ---------- */
+  :root{
+    --navy:#0F1725;
+    --navy-2:#16202F;
+    --navy-3:#0A101A;
+    --blue:#2F6BD8;
+    --blue-deep:#2557B3;
+    --blue-soft:#E9F0FC;
+    --cream:#F3F1EC;
+    --cream-2:#FBF9F5;
+    --white:#FFFFFF;
+    --ink:#141A24;
+    --ink-2:#3A4453;
+    --muted:#67707E;
+    --on-navy:#F3F1EC;
+    --on-navy-muted:#A9B4C4;
+    --gold:#F5C428;
+    --amber:#9A6B0E;
+    --amber-bg:#FBF2DA;
+    --amber-line:#EBD9AE;
+    --line:rgba(15,23,37,.12);
+    --line-soft:rgba(15,23,37,.07);
+    --r:18px;
+    --r-lg:26px;
+    --shadow:0 18px 48px -28px rgba(15,23,37,.45);
+    --shadow-soft:0 10px 30px -22px rgba(15,23,37,.5);
+    --font:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --cond:"Barlow Condensed","Pretendard",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:var(--font);
+    font-size:16px;
+    line-height:1.72;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:0;
+  }
+  img{max-width:100%;display:block;height:auto}
+  a{color:inherit;text-decoration:none}
+  ::selection{background:#CFE0FB;color:var(--navy)}
+
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+  .sec{padding:64px 0}
+  @media(min-width:760px){ .sec{padding:92px 0} }
+
+  /* ---------- 진행 막대 ---------- */
+  .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--blue);z-index:80;transition:width .1s linear}
+
+  /* ---------- 공통 머리 ---------- */
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:var(--cond);font-weight:600;font-size:14px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--blue);
+  }
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--blue);display:block}
+  .sec-title{
+    font-size:clamp(25px,6.4vw,40px);font-weight:900;line-height:1.24;letter-spacing:-.035em;
+    margin:14px 0 0;
+  }
+  .sec-lead{margin:14px 0 0;color:var(--ink-2);font-size:clamp(15px,3.9vw,17.5px);max-width:44ch}
+  .selfnote{
+    display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin:16px 0 0;max-width:100%;
+    font-family:inherit;font-size:13px;font-weight:700;line-height:1.5;text-align:left;cursor:pointer;
+    color:#2557B3;background:var(--blue-soft);border:1px solid #CFE0FB;border-radius:10px;padding:9px 12px;
+  }
+  .selfnote b{
+    font-size:12px;font-weight:800;color:#fff;background:var(--blue);border-radius:6px;padding:3px 7px;
+    white-space:nowrap;
+  }
+  .selfnote:active{transform:scale(.995)}
+  .tiny{font-size:13px;line-height:1.65;color:var(--muted)}
+
+  /* ---------- 히어로 ---------- */
+  .hero{
+    position:relative;overflow:hidden;color:var(--on-navy);
+    background:
+      radial-gradient(120% 82% at 88% 6%, rgba(47,107,216,.30) 0%, rgba(47,107,216,0) 58%),
+      radial-gradient(90% 60% at 6% 96%, rgba(47,107,216,.16) 0%, rgba(47,107,216,0) 62%),
+      var(--navy);
+    padding:26px 0 0;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(rgba(243,241,236,.045) 1px,transparent 1px);
+    background-size:100% 46px;opacity:.5;
+    mask-image:linear-gradient(180deg,#000 0%,transparent 72%);
+    -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 72%);
+  }
+  .hero-inner{position:relative;z-index:2}
+  .brandline{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}
+  .wordmark{display:flex;align-items:baseline;gap:9px;min-width:0}
+  .wordmark b{font-size:21px;font-weight:900;letter-spacing:-.03em;color:var(--on-navy)}
+  .wordmark span{font-family:var(--cond);font-size:12px;letter-spacing:.18em;color:var(--on-navy-muted)}
+  .hero-tel{
+    display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;
+    border:1px solid rgba(243,241,236,.28);border-radius:999px;
+    padding:7px 13px;font-size:13px;font-weight:700;color:var(--on-navy);
+    font-variant-numeric:tabular-nums;
+  }
+  .hero-grid{display:grid;gap:6px;padding:34px 0 0}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(243,241,236,.08);border:1px solid rgba(243,241,236,.22);
+    border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:600;
+    letter-spacing:.01em;color:#E4EAF3;width:fit-content;
+  }
+  .badge i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:block;flex:0 0 auto}
+  .hero h1{
+    font-size:clamp(42px,12.4vw,74px);font-weight:900;line-height:1.04;letter-spacing:-.05em;
+    margin:20px 0 0;text-wrap:balance;
+  }
+  .hero h1 em{font-style:normal;color:#5B93F0;display:block}
+  .hero-sub{
+    margin:20px 0 0;max-width:34ch;font-size:clamp(15px,4vw,18px);line-height:1.68;
+    color:#CBD4E2;
+  }
+  .promises{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+  .promises li{
+    display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;
+    color:#EAF0F8;background:rgba(47,107,216,.20);border:1px solid rgba(91,147,240,.42);
+    border-radius:9px;padding:7px 11px;
+  }
+  .promises svg{flex:0 0 auto}
+  .hero-note{
+    display:flex;align-items:center;gap:8px;margin:26px 0 0;
+    font-size:12.5px;color:var(--on-navy-muted);letter-spacing:.01em;
+  }
+  .hero-note::before{content:"";width:16px;height:1px;background:rgba(243,241,236,.4)}
+
+  .hero-char{position:relative;display:flex;justify-content:center;margin-top:2px}
+  .hero-char::before{
+    content:"";position:absolute;left:50%;top:52%;width:min(92vw,430px);aspect-ratio:1;
+    transform:translate(-50%,-50%);border-radius:50%;
+    background:radial-gradient(circle,rgba(47,107,216,.42) 0%,rgba(47,107,216,0) 66%);
+  }
+  .hero-char img{
+    position:relative;width:min(72vw,300px);height:auto;
+    filter:drop-shadow(0 26px 32px rgba(0,0,0,.34));
+    animation:float 7s ease-in-out infinite;
+  }
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+  /* 티커 */
+  .ticker{
+    position:relative;z-index:2;margin-top:8px;
+    border-top:1px solid rgba(243,241,236,.14);
+    background:rgba(10,16,26,.55);
+    overflow:hidden;
+  }
+  .ticker-run{display:flex;width:max-content;animation:run 34s linear infinite}
+  .ticker-run span{
+    display:flex;align-items:center;gap:14px;padding:13px 0;
+    font-family:var(--cond);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#9FB0C6;
+    white-space:nowrap;
+  }
+  .ticker-run span b{color:#E7EDF6;font-weight:600}
+  .ticker-run span i{width:5px;height:5px;border-radius:50%;background:var(--blue);display:block}
+  @keyframes run{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  @media(max-width:380px){
+    .promises li{font-size:11.5px;padding:6px 9px;gap:6px}
+    .hero-note{font-size:11.8px}
+  }
+
+  @media(min-width:860px){
+    .hero{padding-top:30px}
+    .hero-grid{grid-template-columns:1.06fr .94fr;align-items:end;gap:24px;padding:46px 0 0}
+    .hero h1{margin-top:24px}
+    .hero-char{justify-content:flex-end;margin-top:0;padding-bottom:18px}
+    .hero-char img{width:min(38vw,392px)}
+    .hero-char::before{width:min(46vw,500px);top:48%;left:58%}
+  }
+
+  /* ---------- 왜 예다움 ---------- */
+  .why-head{max-width:52ch}
+  .why-grid{display:grid;gap:14px;margin-top:32px}
+  @media(min-width:780px){ .why-grid{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px} }
+  .why-card{
+    background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r);
+    padding:24px 22px 26px;box-shadow:var(--shadow-soft);position:relative;overflow:hidden;
+  }
+  .why-card::after{
+    content:"";position:absolute;left:0;top:0;width:100%;height:3px;
+    background:linear-gradient(90deg,var(--blue),rgba(47,107,216,0));
+  }
+  .num{
+    width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;
+    display:inline-flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:15px;letter-spacing:0;font-variant-numeric:tabular-nums;
+  }
+  .why-card h3{margin:15px 0 0;font-size:19px;font-weight:800;line-height:1.45;letter-spacing:-.03em}
+  .why-card p{margin:9px 0 0;font-size:14.5px;line-height:1.72;color:var(--ink-2)}
+
+  .compare{
+    margin-top:18px;background:var(--white);border:1px solid var(--line-soft);
+    border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-soft);
+  }
+  .compare-row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-soft)}
+  .compare-row:first-child{border-top:0;background:var(--cream-2)}
+  .compare-row > div{padding:15px 16px;font-size:13.6px;line-height:1.6;display:flex;gap:8px;align-items:flex-start}
+  .compare-row > div + div{border-left:1px solid var(--line-soft);background:rgba(47,107,216,.045)}
+  .compare-row .them{color:var(--muted)}
+  .compare-row .us{color:var(--ink);font-weight:700}
+  .compare-head{font-family:var(--cond);letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:600}
+  .lbl{display:none}
+  .compare-row .them.compare-head{color:var(--muted)}
+  .compare-row .us.compare-head{color:var(--blue)}
+  .mark-x{color:#B9C0CB;font-weight:800;flex:0 0 auto}
+  .mark-o{color:var(--blue);font-weight:800;flex:0 0 auto}
+  @media(max-width:560px){
+    .compare-row{grid-template-columns:1fr;border-top:1px solid var(--line-soft)}
+    .compare-row:first-child{display:none}
+    .compare-row > div + div{border-left:0;border-top:1px dashed var(--line-soft)}
+    .compare-row > div .mark-x,.compare-row > div .mark-o{display:none}
+    .lbl{display:block;font-size:10.5px;font-weight:800;letter-spacing:.04em;margin-bottom:2px}
+    .lbl-t{color:#98A1AE}
+    .lbl-u{color:var(--blue)}
+  }
+
+  /* ---------- 하는 일 ---------- */
+  .services{background:var(--white);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .tabs{
+    display:flex;gap:8px;margin-top:28px;overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;padding-bottom:3px;
+  }
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;overflow:visible}
+  .tabs-grid .tab:last-child{grid-column:1 / -1}
+  .tab{
+    flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;
+    font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:-.01em;color:var(--ink-2);
+    background:var(--cream);border:1px solid var(--line);border-radius:999px;
+    padding:10px 16px;cursor:pointer;transition:background .18s,color .18s,border-color .18s;
+    white-space:nowrap;
+  }
+  .tab b{font-family:var(--cond);font-size:12px;letter-spacing:.08em;color:var(--blue);font-weight:600}
+  .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .tab[aria-selected="true"] b{color:#7BAAFB}
+  .tab:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  @media(max-width:819px){
+    .tab{justify-content:flex-start;padding:9px 12px;font-size:12.8px;gap:6px}
+  }
+  @media(min-width:820px){
+    .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;overflow:visible}
+    .tabs-grid{grid-template-columns:repeat(5,1fr)}
+    .tabs-grid .tab:last-child{grid-column:auto}
+    .tab{justify-content:flex-start;padding:12px 16px;border-radius:14px}
+  }
+
+  .panel{
+    margin-top:16px;border:1px solid var(--line-soft);border-radius:var(--r-lg);
+    background:var(--cream-2);padding:26px 22px 24px;box-shadow:var(--shadow);
+  }
+  .panel[hidden]{display:none}
+  .panel-top{display:flex;align-items:center;gap:14px}  .panel-num{
+    font-family:var(--cond);font-size:44px;line-height:1;font-weight:600;color:rgba(47,107,216,.30);
+    letter-spacing:.02em;flex:0 0 auto;margin-top:-4px;
+  }
+  .panel h3{margin:0;font-size:clamp(20px,5.2vw,27px);font-weight:900;line-height:1.3;letter-spacing:-.035em}
+  .panel-lead{margin:5px 0 0;font-size:14.5px;color:var(--blue);font-weight:700}
+  .panel-body{margin:16px 0 0;font-size:15px;line-height:1.78;color:var(--ink-2);max-width:52ch}
+  .checks{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}
+  .checks li{display:flex;gap:10px;font-size:14.4px;line-height:1.62;align-items:flex-start}
+  .checks svg{flex:0 0 auto;margin-top:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px;padding-top:16px;border-top:1px dashed var(--line)}
+  .chips span{
+    font-family:var(--cond);font-size:12.5px;letter-spacing:.08em;
+
+    color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:7px;padding:5px 9px;
+  }
+  .panel-art{margin:20px 0 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .panel-art img{width:186px;border-radius:6px;border:1px solid var(--line);box-shadow:0 14px 26px -18px rgba(15,23,37,.6);transform:rotate(-1.6deg)}
+  .panel-art p{margin:0;font-size:12.8px;color:var(--muted);max-width:26ch}
+  @media(min-width:820px){
+    .panel{padding:34px 34px 30px;margin-top:20px}
+    .panel-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:stretch}
+    .panel-art{margin-top:0;flex-direction:column;align-items:flex-start;gap:12px}
+    .panel-art img{width:100%;max-width:230px}
+  }
+
+  /* 탭 오른쪽 예시 카드 */
+  .panel-side{
+    margin-top:22px;background:var(--white);border:1px solid var(--line-soft);border-radius:14px;
+    padding:16px 16px 18px;
+  }
+  @media(min-width:820px){ .panel-side{margin-top:2px;height:100%;display:flex;flex-direction:column} }
+  .panel-side .side-note:last-child{margin-top:auto;padding-top:12px}
+  .panel-side .ps-head{
+    display:block;font-family:var(--cond);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;
+    color:#8A94A3;font-weight:600;
+  }
+  .side-lbl{display:block;margin-top:14px;font-size:11.5px;font-weight:800;color:var(--blue);letter-spacing:.01em}
+  .side-strong{margin:4px 0 0;font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.02em;color:var(--ink)}
+  .side-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+  .side-tags span{font-size:11.5px;font-weight:700;color:#2A4E8C;background:var(--blue-soft);border-radius:5px;padding:3px 7px}
+  .side-note{margin:11px 0 0;font-size:11.8px;line-height:1.6;color:var(--muted)}
+  .side-steps{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+  .side-steps li{display:flex;gap:8px;align-items:baseline;font-size:12.8px;line-height:1.5;color:var(--ink-2)}
+  .side-steps b{
+    flex:0 0 52px;font-family:var(--cond);font-size:11.5px;letter-spacing:.04em;color:var(--blue);font-weight:600;
+  }
+
+  /* ---------- 사례 ---------- */
+  .honest{
+    display:flex;gap:10px;align-items:flex-start;margin-top:20px;
+    background:rgba(15,23,37,.045);border-radius:12px;padding:13px 15px;
+    font-size:12.8px;line-height:1.66;color:var(--ink-2);max-width:62ch;
+  }
+  .honest b{color:var(--ink)}
+  .honest svg{flex:0 0 auto;margin-top:2px}
+  .case-grid{display:grid;gap:14px;margin-top:22px}
+  @media(min-width:840px){ .case-grid{grid-template-columns:repeat(3,1fr);gap:18px} }
+
+  .case{
+    background:var(--white);border:1px solid var(--line-soft);border-radius:var(--r);
+    padding:20px 20px 22px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;
+  }
+  .case-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+  .tag{
+    font-size:11.5px;font-weight:800;letter-spacing:.02em;color:var(--blue);
+    background:var(--blue-soft);border-radius:6px;padding:4px 8px;white-space:nowrap;
+  }
+  .src{font-size:11px;color:#98A1AE;text-align:right;line-height:1.35}
+  .bignum{font-size:clamp(32px,8.6vw,40px);font-weight:900;letter-spacing:-.045em;line-height:1;color:var(--navy);font-variant-numeric:tabular-nums}
+  .bignum small{font-size:.46em;font-weight:800;letter-spacing:-.02em;margin-left:2px;color:var(--navy)}
+  .cap{margin:7px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+  .case h4{margin:15px 0 0;font-size:16.5px;font-weight:800;line-height:1.45;letter-spacing:-.025em}
+  .case p{margin:8px 0 0;font-size:13.8px;line-height:1.72;color:var(--ink-2);flex:1 1 auto}
+  .quote{
+    margin:16px 0 0;padding:12px 0 0 13px;border-left:2px solid var(--blue);
+    font-size:13px;line-height:1.66;color:var(--blue-deep);font-weight:600;
+  }
+  .quote em{display:block;font-style:normal;font-family:var(--cond);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#9CB2D2;margin-bottom:3px}
+
+  /* ---------- 샘플 ---------- */
+  .sample{
+    background:var(--white);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);
+  }
+  .sample-grid{display:grid;gap:26px;margin-top:32px}
+  @media(min-width:820px){ .sample-grid{grid-template-columns:330px 1fr;gap:44px;align-items:start} }
+
+  .phone{
+    position:relative;margin:0 auto;width:min(84vw,320px);
+    border-radius:34px;padding:9px;background:linear-gradient(160deg,#243043,#0F1725);
+    box-shadow:0 30px 60px -34px rgba(15,23,37,.85),0 0 0 1px rgba(15,23,37,.6);
+  }
+  .phone-screen{position:relative;border-radius:26px;overflow:hidden;background:#000;aspect-ratio:9/16}
+  .phone video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+  .phone-screen .stage{
+    position:absolute;inset:0;border:0;padding:0;background:transparent;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+  }
+  .stage .play-circle{
+    width:66px;height:66px;border-radius:50%;background:rgba(251,249,245,.96);
+    display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.45);
+    transition:opacity .22s,transform .22s;
+  }
+  .phone-screen.is-playing .stage .play-circle{opacity:0;transform:scale(.86)}
+  .pbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.22);pointer-events:none}
+  .pbar i{display:block;height:100%;width:0;background:#5B93F0;transition:width .12s linear}
+  .mutebtn{
+    position:absolute;right:9px;bottom:11px;width:34px;height:34px;border-radius:50%;
+    background:rgba(10,16,26,.6);border:1px solid rgba(243,241,236,.3);color:#fff;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;
+  }
+  .mutebtn .off{display:none}
+  .mutebtn.is-muted .on{display:none}
+  .mutebtn.is-muted .off{display:block}
+  .phone-note{margin:16px auto 0;text-align:center;font-size:12.5px;color:var(--muted);max-width:30ch}
+
+  .script-card{background:var(--cream);border:1px solid var(--line-soft);border-radius:var(--r);padding:20px}
+  .script-card h4{margin:0 0 4px;font-size:15px;font-weight:800;letter-spacing:-.02em}
+  .script-card .tiny{margin:0}
+  .lines{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:9px}
+  .lines li{display:flex;gap:9px;align-items:flex-start;font-size:13.8px;line-height:1.6}
+  .who{
+    flex:0 0 auto;font-size:10.5px;font-weight:800;letter-spacing:.02em;border-radius:5px;
+    padding:3px 6px;margin-top:1px;
+  }
+  .who.a{background:var(--navy);color:#F3F1EC}
+  .who.b{background:#fff;color:var(--navy);border:1px solid var(--line)}
+  .sample-info{margin-top:18px;display:grid;gap:12px}
+  .info-row{display:flex;gap:10px;font-size:13.5px;line-height:1.66;color:var(--ink-2)}
+  .info-row b{flex:0 0 74px;color:var(--ink);font-weight:800;font-size:12.5px;padding-top:1px}
+  .sample-foot{
+    margin-top:20px;padding:13px 15px;border-radius:12px;background:var(--blue-soft);
+    font-size:12.8px;line-height:1.66;color:#2A4E8C;
+  }
+
+  .channels{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .ch{
+    display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;
+    padding:11px 15px;font-size:13.5px;font-weight:700;background:var(--white);color:var(--ink);
+    box-shadow:var(--shadow-soft);
+  }
+  .ch small{display:block;font-size:11.5px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .ch svg{flex:0 0 auto}
+  .ch .ch-txt{display:flex;flex-direction:column;line-height:1.35;text-align:left}
+  .ch:hover{border-color:var(--blue)}
+
+  /* ---------- 지원금 ---------- */
+  .aid{background:var(--amber-bg);border-top:1px solid var(--amber-line);border-bottom:1px solid var(--amber-line)}
+  .aid .eyebrow{color:var(--amber)}
+  .aid .eyebrow::before{background:var(--amber)}
+  .aid h2{color:#241A06}
+  .aid .sec-lead{color:#5C4A21}
+  .aid-list{margin-top:26px;background:var(--white);border:1px solid var(--amber-line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-soft)}
+  .aid-row{display:grid;grid-template-columns:1fr auto;gap:6px 14px;padding:17px 18px;border-top:1px solid rgba(235,217,174,.7);align-items:start}
+  .aid-row:first-child{border-top:0}
+  .aid-row h4{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.025em;grid-column:1}
+  .aid-row p{margin:5px 0 0;font-size:12.6px;line-height:1.6;color:var(--muted);grid-column:1}
+  .aid-amt{font-size:22px;font-weight:900;letter-spacing:-.04em;color:#7A5206;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums;grid-row:1;grid-column:2}
+  .aid-due{
+    grid-column:2;grid-row:2;justify-self:end;
+    font-size:11.5px;font-weight:800;color:#8A5A05;background:var(--amber-bg);
+    border:1px solid var(--amber-line);border-radius:999px;padding:3px 9px;white-space:nowrap;
+  }
+  @media(min-width:760px){
+    .aid-row{grid-template-columns:1fr 130px 150px;align-items:center;padding:20px 24px}
+    .aid-row h4{grid-column:1}
+    .aid-row p{grid-column:1}
+    .aid-amt{grid-column:2;grid-row:1 / span 2;text-align:right}
+    .aid-due{grid-column:3;grid-row:1 / span 2}
+  }
+  @media(max-width:759px){
+    .aid-due{grid-column:1;grid-row:3;justify-self:start;margin-top:3px}
+    .aid-row p{grid-column:1 / -1}
+    .aid-row{padding-bottom:16px}
+  }
+  .aid-note{margin:16px 0 0;font-size:12.3px;line-height:1.7;color:#6B5626;max-width:70ch}
+  .aid-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:22px}
+  .aid-cta p{margin:0;font-size:14.5px;font-weight:700;color:#241A06}
+
+  /* ---------- 진행 순서 ---------- */
+  .steps{display:grid;gap:0;margin-top:34px}
+  .step{position:relative;display:grid;grid-template-columns:48px 1fr;gap:16px;padding-bottom:26px}
+  .step:last-child{padding-bottom:0}
+  .step::before{
+    content:"";position:absolute;left:23px;top:44px;bottom:0;width:2px;
+    background:repeating-linear-gradient(180deg,rgba(47,107,216,.45) 0 5px,transparent 5px 11px);
+  }
+  .step:last-child::before{display:none}
+  .step-num{
+    width:46px;height:46px;border-radius:50%;background:var(--white);border:2px solid var(--blue);
+    color:var(--blue);display:flex;align-items:center;justify-content:center;
+    font-weight:900;font-size:17px;letter-spacing:0;font-variant-numeric:tabular-nums;position:relative;z-index:1;
+  }
+  .step-num.filled{background:var(--blue);color:#fff}
+  .step-body{padding-top:3px}
+  .step-kicker{font-family:var(--cond);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);font-weight:600}
+  .step-body h3{margin:3px 0 0;font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.45}
+  .step-body p{margin:6px 0 0;font-size:13.8px;line-height:1.68;color:var(--ink-2)}
+  @media(min-width:820px){
+    .steps{grid-template-columns:repeat(4,1fr);gap:22px}
+    .step{grid-template-columns:1fr;gap:0;padding-bottom:0}
+    .step::before{left:56px;right:-22px;top:23px;bottom:auto;height:2px;width:auto;
+      background:repeating-linear-gradient(90deg,rgba(47,107,216,.45) 0 5px,transparent 5px 11px)}
+    .step:last-child::before{display:none}
+    .step-body{padding-top:16px}
+  }
+
+  /* ---------- 상담 ---------- */
+  .contact{
+    position:relative;overflow:hidden;color:var(--on-navy);
+    background:
+      radial-gradient(100% 70% at 92% 8%, rgba(47,107,216,.32) 0%, rgba(47,107,216,0) 60%),
+      var(--navy);
+  }
+  .contact-grid{display:grid;gap:24px;align-items:center}
+  @media(min-width:860px){ .contact-grid{grid-template-columns:1fr auto;gap:40px} }
+  .contact h2{font-size:clamp(26px,6.6vw,42px);font-weight:900;line-height:1.22;letter-spacing:-.04em;margin:12px 0 0}
+  .contact p.sub{margin:14px 0 0;color:#C2CCDB;font-size:15px;max-width:36ch}
+  .contact .eyebrow{color:#7BAAFB}
+  .contact .eyebrow::before{background:#7BAAFB}
+  .telbig{
+    display:inline-block;margin-top:22px;font-size:clamp(30px,8.6vw,44px);font-weight:900;
+    letter-spacing:-.04em;color:#fff;font-variant-numeric:tabular-nums;line-height:1.1;
+  }
+  .telbig:hover{color:#9CC0FF}
+  .contact-char{display:none}
+  @media(min-width:860px){
+    .contact-char{display:block;width:220px;opacity:.95}
+  }
+  .btns{display:grid;grid-template-columns:1fr;gap:10px;margin-top:24px;max-width:340px}
+  .btns a{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:13px;padding:15px 12px;font-size:15px;font-weight:800;letter-spacing:-.01em;
+    border:1px solid rgba(243,241,236,.26);color:#EAF0F8;background:rgba(243,241,236,.06);
+    transition:background .18s,border-color .18s,transform .18s;
+    font-family:inherit;cursor:pointer;
+  }
+  .btns a:hover{background:rgba(243,241,236,.12)}
+  .btns a.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  .btns a.primary:hover{background:#3A78E8}
+  .btns a:active{transform:scale(.99)}
+
+  .contact-lines{margin-top:16px;max-width:340px}
+  .cl{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-top:1px solid rgba(243,241,236,.13)}
+  .cl:first-child{border-top:0}
+  .cl-k{flex:0 0 44px;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:#8FA1B8}
+  .cl-v{font-size:15px;font-weight:700;letter-spacing:-.01em;color:#EAF0F8;font-variant-numeric:tabular-nums;user-select:text;-webkit-user-select:text}
+  .cl-hint{margin:8px 0 0;font-size:11.5px;color:#7E8DA2}
+
+  /* ---------- 푸터 ---------- */
+  .foot{background:var(--navy-3);color:#93A0B2;padding:34px 0 calc(122px + env(safe-area-inset-bottom))}
+  .foot-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .foot-top b{color:#EAF0F8;font-size:16px;font-weight:900;letter-spacing:-.03em}
+  .foot-top span{font-size:12px;letter-spacing:.02em}
+  .foot-lines{margin:14px 0 0;font-size:12.5px;line-height:1.9;color:#8B98AA}
+  .foot-lines b{color:#CBD5E2;font-weight:600}
+  .foot-note{margin:16px 0 0;font-size:11.5px;line-height:1.7;color:#6D7A8C;max-width:70ch}
+  .foot-copy{margin:14px 0 0;font-family:var(--cond);font-size:11px;letter-spacing:.14em;color:#4E5A6B;text-transform:uppercase}
+
+  /* ---------- 떠 있는 상담 바 ---------- */
+  .floatbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:70;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(243,241,236,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid rgba(15,23,37,.10);
+    display:flex;gap:9px;align-items:center;
+    transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .25s;
+  }
+  .floatbar .fb-label{font-size:11.5px;line-height:1.3;color:var(--muted);font-weight:700;flex:0 0 auto;padding-right:2px}
+  .floatbar a{
+    flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:7px;
+    border-radius:12px;padding:13px 10px;font-size:14px;font-weight:800;letter-spacing:-.01em;
+    border:1px solid var(--line);background:var(--white);color:var(--navy);
+    font-family:inherit;cursor:pointer;
+  }
+  .floatbar a.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+  @media(min-width:760px){ .floatbar{max-width:560px;left:50%;transform:translateX(-50%);border-radius:16px;bottom:14px;border:1px solid rgba(15,23,37,.12);box-shadow:0 18px 40px -22px rgba(15,23,37,.5)} }
+
+  /* ---------- 등장 애니메이션 ---------- */
+  [data-rv]{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s cubic-bezier(.22,.61,.36,1)}
+  [data-rv].is-in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important}
+    [data-rv]{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ================= 히어로 ================= -->
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="brandline">
+      <div class="wordmark"><b>예다움</b><span>YEDAUM</span></div>
+      <a class="hero-tel" href="tel:01054982889">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2.1 1.6a12 12 0 0 0 5.9 5.9l1.6-2.1 4 1.6v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        010-5498-2889
+      </a>
+    </div>
+
+    <div class="hero-grid">
+      <div>
+        <span class="badge"><i></i>정관 동네 가게 전문 · 상호 예다움</span>
+        <h1>동네 손님만<em>데려옵니다</em></h1>
+        <p class="hero-sub">사장님은 가게 일만 하세요. 블로그·클립 쇼츠·네이버 플레이스까지 예다움이 직접 챙깁니다.</p>
+        <ul class="promises">
+          <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" stroke="#8FBCFF" stroke-width="1.9"/><circle cx="12" cy="10" r="2.4" stroke="#8FBCFF" stroke-width="1.9"/></svg>정관 현장 직접 방문</li>
+          <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 4.8 6.6v5.2c0 4.4 3 7.4 7.2 8.7 4.2-1.3 7.2-4.3 7.2-8.7V6.6L12 3.5Z" stroke="#8FBCFF" stroke-width="1.9" stroke-linejoin="round"/><path d="m8.9 12 2.2 2.2 4-4.4" stroke="#8FBCFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>불법 트래픽 작업 0%</li>
+          <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13" stroke="#8FBCFF" stroke-width="1.9" stroke-linecap="round"/></svg>가게 맞춤 1편부터</li>
+        </ul>
+        <p class="hero-note">부산 기장군 정관읍 · 방문 상담은 무료입니다</p>
+      </div>
+
+      <div class="hero-char">
+        <img src="char-hero.png" width="620" height="551" alt="파란 망토를 두르고 확성기를 든 예다움 캐릭터">
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-run">
+      <span><b>네이버 블로그</b><i></i><b>네이버 클립</b><i></i><b>유튜브 쇼츠</b><i></i><b>인스타 릴스</b><i></i><b>네이버 플레이스</b><i></i><b>당근 비즈프로필</b><i></i><b>전단지 · 명함</b><i></i><b>한 장 홈페이지</b><i></i></span>
+      <span><b>네이버 블로그</b><i></i><b>네이버 클립</b><i></i><b>유튜브 쇼츠</b><i></i><b>인스타 릴스</b><i></i><b>네이버 플레이스</b><i></i><b>당근 비즈프로필</b><i></i><b>전단지 · 명함</b><i></i><b>한 장 홈페이지</b><i></i></span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= 01 왜 예다움 ================= -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">01 — Why</span>
+      <h2 class="sec-title">왜 ‘예다움’인가요?</h2>
+      <p class="sec-lead">서울 대행사와 다른 점은 세 가지입니다. 가격이 아니라 방식이 다릅니다.</p>
+    </div>
+
+    <div class="why-grid">
+      <article class="why-card" data-rv>
+        <span class="num">1</span>
+        <h3>정관 상권을 직접 발로 뜁니다</h3>
+        <p>전화 영업만 하는 서울 업체가 아니라, 가게에 직접 들러 메뉴·시술·분위기를 보고 찍습니다. 사진이 남의 가게 같지 않은 이유입니다.</p>
+      </article>
+      <article class="why-card" data-rv>
+        <span class="num">2</span>
+        <h3>가짜 트래픽·어뷰징은 하지 않습니다</h3>
+        <p>저품질 위험이 있는 불법 유입·대본 작업 없이, 네이버가 좋아하는 정직한 글·클립·사진만 만듭니다.</p>
+      </article>
+      <article class="why-card" data-rv>
+        <span class="num">3</span>
+        <h3>한 번에 다섯 가지를 같이 채웁니다</h3>
+        <p>블로그 글 하나 쓰고 끝내지 않습니다. 쇼츠(클립·유튜브·인스타)·네이버 플레이스·당근 비즈프로필·한 장 홈페이지까지 한 번에 연결합니다.</p>
+      </article>
+    </div>
+
+    <div class="compare" data-rv role="table" aria-label="다른 곳과 예다움의 차이">
+      <div class="compare-row" role="row">
+        <div class="them compare-head" role="columnheader">전화·문자로만 하는 곳</div>
+        <div class="us compare-head" role="columnheader">예다움</div>
+      </div>
+      <div class="compare-row" role="row">
+        <div class="them" role="cell"><span class="mark-x" aria-hidden="true">—</span><span><b class="lbl lbl-t">다른 곳</b>전화·문자로만 상담합니다</span></div>
+        <div class="us" role="cell"><span class="mark-o" aria-hidden="true">✓</span><span><b class="lbl lbl-u">예다움</b>정관 가게에 직접 들러 봅니다</span></div>
+      </div>
+      <div class="compare-row" role="row">
+        <div class="them" role="cell"><span class="mark-x" aria-hidden="true">—</span><span><b class="lbl lbl-t">다른 곳</b>유입·대본 작업으로 순위를 올립니다</span></div>
+        <div class="us" role="cell"><span class="mark-o" aria-hidden="true">✓</span><span><b class="lbl lbl-u">예다움</b>직접 찍은 사진과 정직한 글로 채웁니다</span></div>
+      </div>
+      <div class="compare-row" role="row">
+        <div class="them" role="cell"><span class="mark-x" aria-hidden="true">—</span><span><b class="lbl lbl-t">다른 곳</b>블로그 글 하나 올리고 끝냅니다</span></div>
+        <div class="us" role="cell"><span class="mark-o" aria-hidden="true">✓</span><span><b class="lbl lbl-u">예다움</b>클립·플레이스·당근·홈페이지까지 이어서 연결합니다</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 하는 일 ================= -->
+<section class="sec services" id="work">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">02 — Work</span>
+      <h2 class="sec-title">해 드리는 일 다섯 가지</h2>
+      <p class="sec-lead">하나만 하지 않습니다. 손님이 검색하고, 영상으로 보고, 마지막에 예약을 누르는 길을 처음부터 끝까지 잇습니다.</p>
+      <button type="button" class="selfnote" id="selfnote">
+        <span>지금 보고 계신 이 페이지가 그 한 장 홈페이지의 실제 사례입니다.</span>
+        <b>05번 보기</b>
+      </button>
+    </div>
+
+    <div class="tabs tabs-grid" role="tablist" aria-label="하는 일" data-tabs>
+      <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true"><b>01</b>네이버 블로그</button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false"><b>02</b>클립·쇼츠</button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false"><b>03</b>플레이스</button>
+      <button class="tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false"><b>04</b>당근·전단지</button>
+      <button class="tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false"><b>05</b>한 장 홈페이지</button>
+    </div>
+
+    <div class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+      <div class="panel-grid">
+        <div>
+          <div class="panel-top">
+            <span class="panel-num" aria-hidden="true">01</span>
+            <div>
+              <h3>네이버 블로그 글</h3>
+              <p class="panel-lead">정관 주민이 실제로 검색하는 말로 씁니다</p>
+            </div>
+          </div>
+          <p class="panel-body">가게 이야기·메뉴·방문 후기를 정관 주민 검색에 걸리게 작성합니다. 읽는 사람은 결국 ‘정관 ○○’을 검색한 우리 동네 사람입니다.</p>
+          <ul class="checks">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>제목에 지역명과 메뉴를 같이 넣습니다 — ‘정관’ + ‘피부관리’</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>직접 가서 찍은 사진만 씁니다. 돌려 쓰는 스톡 사진은 넣지 않습니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>손님이 궁금해하는 것부터 씁니다 — 주차, 대기, 예약 방법</li>
+          </ul>
+          <div class="chips"><span>1편</span><span>사진 10~15장</span><span>1,500자 안팎</span></div>
+        </div>
+        <aside class="panel-side">
+          <span class="ps-head">이렇게 씁니다</span>
+          <span class="side-lbl">제목 예시</span>
+          <p class="side-strong">정관 피부관리, 처음 갈 때 알아야 할 3가지</p>
+          <span class="side-lbl">태그 예시</span>
+          <div class="side-tags"><span>정관 피부관리</span><span>정관 에스테틱</span><span>기장 피부관리실</span></div>
+          <p class="side-note">제목과 태그는 가게·업종에 맞춰 매번 새로 씁니다. 돌려 쓰는 문장은 넣지 않습니다.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+      <div class="panel-grid">
+        <div>
+          <div class="panel-top">
+            <span class="panel-num" aria-hidden="true">02</span>
+            <div>
+              <h3>15초 세로 쇼츠 · 네이버 클립</h3>
+              <p class="panel-lead">영상 하나로 네 군데에 올립니다</p>
+            </div>
+          </div>
+          <p class="panel-body">유튜브 쇼츠·인스타 릴스·틱톡·네이버 클립에 같은 영상을 올립니다. 클립에 가게 장소 태그만 달면 그 영상이 네이버 플레이스에도 그대로 걸립니다.</p>
+          <ul class="checks">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>첫 3초에 결과나 반전을 먼저 보여 줍니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>자막은 크게, 한 줄에 열두 자 안쪽으로</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>시술·조리 중간을 짧게 끊어 찍습니다 — 따로 시간 낼 필요 없습니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>얼굴이 나오는 장면은 사장님 동의를 받고 찍습니다</li>
+          </ul>
+          <div class="chips"><span>15~20초</span><span>세로 1080×1920</span><span>4개 채널 동시 게시</span></div>
+        </div>
+        <aside class="panel-side">
+          <span class="ps-head">15초 구성</span>
+          <ul class="side-steps">
+            <li><b>0~3초</b>결과·반전을 먼저 (후킹)</li>
+            <li><b>3~9초</b>과정·손동작·대화</li>
+            <li><b>9~13초</b>위치·예약 방법</li>
+            <li><b>13~15초</b>가게 이름·전화</li>
+          </ul>
+          <p class="side-note">화면만 봐도 무엇을 하는 곳인지 알게 만듭니다. 자막은 한 줄에 열두 자 안쪽으로.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+      <div class="panel-grid">
+        <div>
+          <div class="panel-top">
+            <span class="panel-num" aria-hidden="true">03</span>
+            <div>
+              <h3>네이버 스마트플레이스 정리</h3>
+              <p class="panel-lead">손님이 마지막에 누르는 ‘우리 가게 간판’</p>
+            </div>
+          </div>
+          <p class="panel-body">시술·메뉴 사진, 대표키워드 5칸, 영업시간, 예약 동선을 한 번에 정리합니다. 블로그와 영상을 보고 마음이 움직인 손님이 결국 누르는 화면입니다.</p>
+          <ul class="checks">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>시술·메뉴 사진을 채웁니다 (미용실 시술 사진은 300장까지, 네이버 기준에 맞는 사진만)</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>대표키워드 5칸 — ‘정관’과 시술명으로. ‘잘하는’ 같은 말은 검수에서 빠집니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>예약·전화·길찾기 버튼까지, 손님이 헤매지 않게</li>
+          </ul>
+          <div class="chips"><span>1회 정비</span><span>월 1회 점검</span></div>
+        </div>
+        <aside class="panel-side">
+          <span class="ps-head">대표키워드 5칸 예시</span>
+          <div class="side-tags"><span>정관</span><span>피부관리</span><span>여드름관리</span><span>홍조관리</span><span>모공관리</span></div>
+          <p class="side-note">지역명 하나 + 시술명 네 개. ‘잘하는’, ‘1등’ 같은 말은 검수에서 빠지니 처음부터 넣지 않습니다.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden>
+      <div class="panel-grid">
+        <div>
+          <div class="panel-top">
+            <span class="panel-num" aria-hidden="true">04</span>
+            <div>
+              <h3>당근 비즈프로필 · 전단지·명함</h3>
+              <p class="panel-lead">동네지도에 뜨는 1분 영상 소식, 그리고 손에 쥐는 종이</p>
+            </div>
+          </div>
+          <p class="panel-body">당근 비즈프로필은 등록도 소식도 무료입니다. 여기에 인쇄용 A5 전단지와 명함 파일을 같은 톤으로 만들어 드립니다.</p>
+          <ul class="checks">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>소식은 사진 20장, 영상 1개(1분 이내)까지 — 동네지도에 무료로 노출</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>광고는 필요할 때만 켜면 됩니다. 가입·소식은 공짜입니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>전단지·명함은 인쇄소에 바로 넘길 수 있는 파일로 드립니다</li>
+          </ul>
+          <div class="chips"><span>소식 주 1~2회</span><span>전단지 A5</span><span>명함 90×50</span></div>
+        </div>
+        <div class="panel-art">
+          <img src="print-a5.jpg" width="520" height="738" alt="예다움 A5 전단지 시안 — 크림 바탕에 네이비·블루로 만든 인쇄물">
+          <p>명함과 전단지도 같은 색과 같은 캐릭터로 만듭니다. 가게마다 한 벌씩.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-5" role="tabpanel" aria-labelledby="tab-5" tabindex="0" hidden>
+      <div class="panel-grid">
+        <div>
+          <div class="panel-top">
+            <span class="panel-num" aria-hidden="true">05</span>
+            <div>
+              <h3>모바일 한 장 홈페이지</h3>
+              <p class="panel-lead">메뉴 · 위치 · 예약 · 전화가 한 화면에</p>
+            </div>
+          </div>
+          <p class="panel-body">메뉴·위치·예약·전화 버튼이 한 화면에 담긴 1장짜리 휴대폰 홈페이지입니다. 어르신 손님도 누르기 쉽고, 사장님은 링크 하나만 카톡으로 보내면 됩니다.</p>
+          <ul class="checks">
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>글씨와 버튼을 크게 — 손가락이 굵어도 한 번에 눌립니다</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>메뉴·가격·영업시간·주차·위치를 한 화면에</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#E9F0FC"/><path d="m8 12.4 2.6 2.5L16 9.6" stroke="#2F6BD8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>설치 없음 — 카톡·문자로 링크 하나만 보내면 열립니다</li>
+          </ul>
+          <div class="chips"><span>한 장</span><span>휴대폰 우선</span><span>링크 하나</span></div>
+        </div>
+        <aside class="panel-side">
+          <span class="ps-head">이 페이지가 견본입니다</span>
+          <span class="side-lbl">사장님 가게로 다시 만들면</span>
+          <p class="side-strong">가게 이름 · 대표 사진 · 메뉴 · 오시는 길 · 전화 버튼</p>
+          <ul class="side-steps">
+            <li><b>첫 화면</b>가게 이름 · 대표 사진</li>
+            <li><b>가운데</b>메뉴 · 가격 · 영업시간</li>
+            <li><b>아래</b>오시는 길 · 전화 · 예약 버튼</li>
+          </ul>
+          <p class="side-note">링크를 받은 손님은 앱을 깔지 않고 바로 열립니다. 카톡 프로필·명함·전단지 어디에 붙여도 같은 화면이 나옵니다.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 사례 ================= -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">03 — Cases</span>
+      <h2 class="sec-title">숫자로 확인된 동네 가게 사례</h2>
+      <div class="honest">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.2" stroke="#5A6472" stroke-width="1.7"/><path d="M12 11v5.4M12 7.8v.2" stroke="#5A6472" stroke-width="1.9" stroke-linecap="round"/></svg>
+        <div>아래 숫자는 모두 <b>언론 보도에 적힌 값</b>입니다. 제가 그 가게 계정에 들어가 직접 센 값이 아니고, 같은 결과를 보장한다는 말도 아닙니다. 방식만 보시면 됩니다.</div>
+      </div>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="사례 업종" data-tabs style="margin-top:24px">
+      <button class="tab" role="tab" id="ctab-1" aria-controls="cpanel-1" aria-selected="true"><b>01</b>피부 · 미용</button>
+      <button class="tab" role="tab" id="ctab-2" aria-controls="cpanel-2" aria-selected="false"><b>02</b>음식 · 카페</button>
+    </div>
+
+    <div id="cpanel-1" role="tabpanel" aria-labelledby="ctab-1">
+      <div class="case-grid">
+        <article class="case" data-rv>
+          <div class="case-top"><span class="tag">피부관리실</span><span class="src">더시그니처매거진<br>2024.8.14</span></div>
+          <div class="bignum">29.2<small>만</small></div>
+          <p class="cap">릴스 1편 조회 · 저장 433 · 공유 105</p>
+          <h4>보정을 뺐더니 29만이 봤습니다</h4>
+          <p>타임동안뷰티센터 지정화 원장은 필터·후보정 없이 기본 카메라로 관리 전후를 찍었습니다. 사진이 아니라 영상이었고, 그 원장은 “10년 동안 마케팅에 돈을 쓰지 않았다”고 했습니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>피부는 예쁘게 만드는 것보다, 안 속이는 게 더 세게 먹힙니다.</blockquote>
+        </article>
+
+        <article class="case" data-rv>
+          <div class="case-top"><span class="tag">1인 뷰티숍</span><span class="src">전자신문<br>2026.12.14</span></div>
+          <div class="bignum">20<small>%</small></div>
+          <p class="cap">고객 수 증가 · 인스타 조회 49만</p>
+          <h4>‘자랑’을 ‘고민’으로 바꾸자</h4>
+          <p>탑메이크업 박혜영 원장은 실력 자랑 영상으로는 반응이 없었습니다. 손님이 무서워하는 것과 해결 과정을 담은 영상으로 바꾸자, 모르던 신규 고객이 찾아왔습니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>손님이 무서워하는 걸 찍으면 됩니다. 그건 원장님이 제일 잘 아십니다.</blockquote>
+        </article>
+
+        <article class="case" data-rv>
+          <div class="case-top"><span class="tag">미용실</span><span class="src">조선비즈<br>2023.12.2</span></div>
+          <div class="bignum">80<small>편</small></div>
+          <p class="cap">두 달 동안 · 조회 수십 회 → 수천 회</p>
+          <h4>51세, 폰 하나로 시작</h4>
+          <p>헤어서은 서은아 원장은 장비 없이 휴대전화로만 찍고 편집했습니다. 손님 취향에 음악을 맞추고, 60초 안에 다 보여 줬습니다. 그렇게 두 달에 80편을 올렸습니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>나이 때문이 아니라, 안 찍어서 안 됐던 겁니다.</blockquote>
+        </article>
+      </div>
+    </div>
+
+    <div id="cpanel-2" role="tabpanel" aria-labelledby="ctab-2" hidden>
+      <div class="case-grid">
+        <article class="case">
+          <div class="case-top"><span class="tag">동네 식당</span><span class="src">인사이트<br>2026.7.14</span></div>
+          <div class="bignum">150<small>만</small></div>
+          <p class="cap">릴스 1편 조회 → 바로 웨이팅</p>
+          <h4>2층 가게가 ‘거리 살리기’로 뒤집혔습니다</h4>
+          <p>부천역 한식주점 정훈 대표는 매장 일상 대신 ‘부천역 거리 살리기’라는 큰 이야기로 찍었습니다. 광고비는 한 푼도 쓰지 않았고, 월매출은 3~4천만 원에서 6~7천만 원대로 올랐습니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>우리 동네 가게를 살린다는 쪽으로 찍으면, 동네 사람들이 퍼 나릅니다.</blockquote>
+        </article>
+
+        <article class="case">
+          <div class="case-top"><span class="tag">참치집</span><span class="src">뉴스코리아<br>2026.12.1</span></div>
+          <div class="bignum">2억<small>1,513만</small></div>
+          <p class="cap">손님이 찍은 쇼츠 조회 (2026.11 기준 · 가게 제공 자료)</p>
+          <h4>손님이 폰을 꺼내는 장면</h4>
+          <p>골드참치 최연 대표의 가게는 직원 인사 장면이 손님 영상으로 터졌습니다. 따라 할 목표는 아니지만 배울 건 하나입니다 — 그 장면이 그 가게에는 있었습니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>터진 건 퍼포먼스가 아니라 사람이었습니다.</blockquote>
+        </article>
+
+        <article class="case">
+          <div class="case-top"><span class="tag">당근 비즈프로필</span><span class="src">당근 공식 사례<br>2024.10.22</span></div>
+          <div class="bignum">172<small>%</small></div>
+          <p class="cap">매출 상승 (6개월 전 대비) · 단골 1,147명</p>
+          <h4>소식만으로도 됩니다 — 단, 이 집은 광고도 썼습니다</h4>
+          <p>일품군계 오산점은 당근 소식과 유료 광고를 함께 운영했습니다. 무료 기능만의 성과가 아니라는 점은 분명히 말씀드립니다.</p>
+          <blockquote class="quote"><em>예다움 한 마디</em>가입도 소식도 공짜입니다. 광고는 필요할 때만 켜면 됩니다.</blockquote>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 샘플 ================= -->
+<section class="sec sample" id="sample">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">04 — Sample</span>
+      <h2 class="sec-title">실제로 만든 샘플입니다</h2>
+      <p class="sec-lead">말로 설명하기 전에, 한 편 보시는 게 빠릅니다. 정관의 한 가게로 만든 15초 영상입니다.</p>
+    </div>
+
+    <div class="sample-grid">
+      <div data-rv>
+        <figure class="phone">
+          <div class="phone-screen">
+            <img src="sample-poster.jpg" width="540" height="960" alt="고은미학 에스테틱 샘플 영상 표지 — 정관 CGV 4층, 피부관리 하는 곳">
+          </div>
+        </figure>
+        <p class="phone-note">15초 · 세로 영상 · 소리 포함<br>상담 자리에서 폰으로 바로 재생해 드립니다</p>
+      </div>
+
+      <div data-rv>
+        <div class="script-card">
+          <h4>이렇게 만들었습니다</h4>
+          <p class="tiny">광고 문구 대신, 지나가던 손님과 이야기 나누는 형식</p>
+          <ul class="lines">
+            <li><span class="who a">예다움</span><span>“정관 CGV 4층, 가 보셨어요?”</span></li>
+            <li><span class="who b">손님</span><span>“거기 뭐가 있어요?”</span></li>
+            <li><span class="who a">예다움</span><span>“고은미학, 피부관리 하는 곳. 예약은 네이버로 하면 돼요.”</span></li>
+          </ul>
+        </div>
+
+        <div class="sample-info">
+          <div class="info-row"><b>가게</b><span>고은미학 에스테틱 — 정관읍 매학리 717-6, CGV 건물 4층</span></div>
+          <div class="info-row"><b>만든 방식</b><span>첫 3초에 ‘정관’과 ‘CGV 4층’이라는 동네 좌표부터. 상호는 4초 뒤에 나옵니다.</span></div>
+          <div class="info-row"><b>넣지 않은 것</b><span>가격, 효과를 약속하는 말, 확인되지 않은 정보는 한 줄도 넣지 않았습니다.</span></div>
+        </div>
+
+        <p class="sample-foot">이 영상은 사장님께 보여 드리려고 만든 시연물입니다. 채널 게시와 상호 사용은 그 가게 사장님 동의를 받은 뒤에 합니다.</p>
+
+        <div class="channels">
+          <a class="ch" href="https://blog.naver.com/wawake" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.6 5.5h4.5l5.6 7.3V5.5h4.7v13h-4.5L9.3 11v7.5H4.6v-13Z" fill="#2F6BD8"/></svg>
+            <span class="ch-txt">예다움 블로그<small>blog.naver.com/wawake</small></span>
+          </a>
+          <a class="ch" href="https://www.youtube.com/@yedaum-ailife" target="_blank" rel="noopener">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.6" y="5.6" width="18.8" height="12.8" rx="4" fill="#2F6BD8"/><path d="M10.4 9.3v5.4l4.6-2.7-4.6-2.7Z" fill="#fff"/></svg>
+            <span class="ch-txt">예다움 유튜브<small>@yedaum-ailife</small></span>
+          </a>
+        </div>
+        <p class="tiny" style="margin-top:10px">두 채널에 매일 글과 짧은 영상을 올리고 있습니다. 만들어 온 것들을 보시면 작업 결을 아실 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 지원금 ================= -->
+<section class="sec aid" id="aid">
+  <div class="wrap">
+    <div data-rv>
+      <span class="eyebrow">05 — 12월 한정</span>
+      <h2 class="sec-title">홍보비가 부담되시면,<br>지원금부터 같이 챙깁니다</h2>
+      <p class="sec-lead">신청은 사장님 명의로 하고, 서류 작성과 절차는 제가 옆에서 도와드립니다. 이번 달에 닫히는 것부터 보세요.</p>
+    </div>
+
+    <div class="aid-list" data-rv>
+      <div class="aid-row">
+        <h4>부산 소상공인 에너지바우처</h4>
+        <p>부산 사업장 · 연매출 3억 원 이하 · 동백전으로 지급</p>
+        <span class="aid-amt">20만원</span>
+        <span class="aid-due">12/31까지</span>
+      </div>
+      <div class="aid-row">
+        <h4>소상공인 경영안정 바우처</h4>
+        <p>연매출 1억 400만 원 미만 · 예산 소진 시 조기 마감</p>
+        <span class="aid-amt">25만원</span>
+        <span class="aid-due">12/31 18시까지</span>
+      </div>
+      <div class="aid-row">
+        <h4>콘텐츠 제작 지원 (홍보영상)</h4>
+        <p>네이버 예약을 쓰는 가게 · 자부담 26만 1천 원(부가세 별도)</p>
+        <span class="aid-amt">235만원</span>
+        <span class="aid-due">12/23 13시까지</span>
+      </div>
+    </div>
+
+    <p class="aid-note">2026년 12월 15일 공고로 확인한 금액과 마감입니다. 조건과 기간은 바뀔 수 있고, 예산이 떨어지면 마감일 전에 닫힙니다. 신청 직전에 잔여 여부를 다시 확인해 드립니다.</p>
+
+    <div class="aid-cta" data-rv>
+      <p>우리 가게가 받을 수 있는지, 전화 한 통이면 바로 확인해 드립니다.</p>
+      <a class="ch" href="tel:01054982889">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2.1 1.6a12 12 0 0 0 5.9 5.9l1.6-2.1 4 1.6v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="#2F6BD8" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <span class="ch-txt">지원금 확인 전화<small>010-5498-2889</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 진행 순서 ================= -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <div class="why-head" data-rv>
+      <span class="eyebrow">06 — Process</span>
+      <h2 class="sec-title">이렇게 진행합니다</h2>
+      <p class="sec-lead">샘플을 먼저 보고 정하시면 됩니다. 계약서부터 꺼내지 않습니다.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step" data-rv>
+        <div class="step-num filled">1</div>
+        <div class="step-body">
+          <span class="step-kicker">Step 1</span>
+          <h3>정관 방문 상담 (무료)</h3>
+          <p>가게를 직접 보고 메뉴·시술·동선을 확인합니다. 그 자리에서 공짜로 고칠 수 있는 것 세 가지를 짚어 드립니다.</p>
+        </div>
+      </div>
+      <div class="step" data-rv>
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <span class="step-kicker">Step 2</span>
+          <h3>가게 맞춤 샘플 1편</h3>
+          <p>사장님 가게로 만든 샘플을 먼저 보십니다. 마음에 드는 부분만 남기고 고치실 부분을 말씀해 주시면 됩니다.</p>
+        </div>
+      </div>
+      <div class="step" data-rv>
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <span class="step-kicker">Step 3</span>
+          <h3>일정·견적 확정</h3>
+          <p>상담 후 맞춤으로 안내합니다. 가게 규모와 필요한 양에 따라 다르기 때문에, 미리 가격표를 걸지 않습니다.</p>
+        </div>
+      </div>
+      <div class="step" data-rv>
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <span class="step-kicker">Step 4</span>
+          <h3>제작·업로드 및 보고</h3>
+          <p>채널에 올리고, 링크와 결과를 정리해 보내 드립니다. 다음에 무엇을 할지도 함께 정합니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 상담 ================= -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">07 — Contact</span>
+        <h2>정관에서<br>직접 뵙겠습니다</h2>
+        <p class="sub">전화도 문자도 같은 번호입니다. 방문 상담은 무료이고, 가격은 상담 후에 정확히 알려 드립니다.</p>
+        <a class="telbig" href="tel:01054982889">010-5498-2889</a>
+        <div class="btns">
+          <a class="primary" href="tel:01054982889">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2.1 1.6a12 12 0 0 0 5.9 5.9l1.6-2.1 4 1.6v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            전화 걸기
+          </a>
+        </div>
+        <div class="contact-lines">
+          <div class="cl">
+            <span class="cl-k">문자</span>
+            <b class="cl-v">010-5498-2889</b>
+          </div>
+          <div class="cl">
+            <span class="cl-k">이메일</span>
+            <b class="cl-v">mcity9890@gmail.com</b>
+          </div>
+          <p class="cl-hint">번호나 주소를 길게 누르면 복사할 수 있습니다.</p>
+        </div>
+      </div>
+      <img class="contact-char" src="char-small.png" width="285" height="253" alt="">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <b>예다움</b>
+      <span>정관 동네 가게 전문</span>
+    </div>
+    <p class="foot-lines">
+      상호 예다움 · 대표 <b>정호철</b> · <b>010-5498-2889</b><br>
+      <b>mcity9890@gmail.com</b> · 사업자등록번호 등록 진행 중
+    </p>
+    <p class="foot-note">이 페이지에 적힌 사례의 조회수·매출은 언론 보도에 실린 값이며, 사장님 가게의 결과를 보장하지 않습니다. 지원금의 금액·조건·마감은 2026년 12월 15일 공고 기준으로, 이후 바뀔 수 있습니다.</p>
+    <p class="foot-copy">YEDAUM · 정관 동네 가게 홍보대행 · 2026</p>
+  </div>
+</footer>
+
+<!-- ================= 떠 있는 상담 바 ================= -->
+<div class="floatbar" id="floatbar">
+  <span class="fb-label">상담<br>무료</span>
+  <a class="primary" href="tel:01054982889">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.5h3l1.6 4-2.1 1.6a12 12 0 0 0 5.9 5.9l1.6-2.1 4 1.6v3c0 1.1-.9 2-2 2A16.5 16.5 0 0 1 4.5 5.5c0-1.1.9-2 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    전화 걸기
+  </a>
+  <a href="#contact">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5.6h16v10.2H12l-4.4 3.4v-3.4H4V5.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+    문자·이메일
+  </a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* 진행 막대 */
+  var bar = document.getElementById("progress");
+  var ticking = false;
+  function onScroll(){
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+      if (bar) bar.style.width = Math.max(0, Math.min(100, p)) + "%";
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  onScroll();
+
+  /* 탭 */
+  document.querySelectorAll("[data-tabs]").forEach(function(group){
+    var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+    function select(tab){
+      tabs.forEach(function(t){
+        var selected = t === tab;
+        t.setAttribute("aria-selected", selected ? "true" : "false");
+        t.tabIndex = selected ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute("aria-controls"));
+        if (panel) panel.hidden = !selected;
+      });
+    }
+    tabs.forEach(function(t, i){
+      t.tabIndex = t.getAttribute("aria-selected") === "true" ? 0 : -1;
+      t.addEventListener("click", function(){ select(t); });
+      t.addEventListener("keydown", function(e){
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === "Home") n = tabs[0];
+        if (e.key === "End") n = tabs[tabs.length - 1];
+        if (n){ e.preventDefault(); select(n); n.focus(); }
+      });
+    });
+  });
+
+  /* 등장 애니메이션 */
+  var items = document.querySelectorAll("[data-rv]");
+  if (reduce || !("IntersectionObserver" in window)) {
+    items.forEach(function(el){ el.classList.add("is-in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* 이 페이지 = 한 장 홈페이지 견본 → 05번 탭으로 */
+  var selfnote = document.getElementById("selfnote");
+  if (selfnote){
+    selfnote.addEventListener("click", function(){
+      var t = document.getElementById("tab-5");
+      if (!t) return;
+      t.click();
+      var bar = t.closest(".tabs") || t;
+      bar.scrollIntoView({behavior: reduce ? "auto" : "smooth", block:"center"});
+      t.focus({preventScroll:true});
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
